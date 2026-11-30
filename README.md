@@ -165,6 +165,7 @@ $adb="$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe"
 
 The fetch script downloads official AMO XPI artifacts, verifies SHA-256 checksums, unpacks them into `app/src/main/assets/extensions/`, validates Gecko extension IDs from `manifest.json`, and writes `app/src/main/assets/extensions.json`.
 
+
 | Extension | Default |
 |---|---|
 | **uBlock Origin** | Enabled |
